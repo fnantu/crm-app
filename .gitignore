@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+desktop.ini
+.DS_Store
+Thumbs.db
+/tmp/
+appsettings.json

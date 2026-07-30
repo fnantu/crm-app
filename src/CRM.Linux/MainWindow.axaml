@@ -1,0 +1,109 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="CRM.Linux.MainWindow"
+        Title="CRM"
+        Width="1100" Height="720"
+        MinWidth="900" MinHeight="600">
+  <TabControl Name="tabControl">
+
+    <!-- Tab 1: Şikayet ve Öneriler -->
+    <TabItem Header="Şikayet ve Öneriler">
+      <Grid RowDefinitions="*,Auto" Margin="5">
+        <ScrollViewer>
+          <ListBox Name="lstComplaints" SelectionMode="Single" Background="White"
+                   BorderBrush="#CCC" BorderThickness="1">
+            <ListBox.ItemTemplate>
+              <DataTemplate>
+                <Border BorderBrush="#E0E0E0" BorderThickness="0,0,0,1" Padding="5">
+                  <StackPanel>
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                      <TextBlock Text="{Binding TicketNo}" Width="60" FontWeight="Bold" />
+                      <TextBlock Text="{Binding Customer}" Width="120" />
+                      <TextBlock Text="{Binding Email}" Width="150" />
+                      <TextBlock Text="{Binding Product}" Width="120" />
+                      <TextBlock Text="{Binding Description}" Width="300" TextWrapping="NoWrap" />
+                      <TextBlock Text="{Binding Status}" Width="80" Foreground="#2E7D32" FontWeight="Bold" />
+                    </StackPanel>
+                  </StackPanel>
+                </Border>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+        </ScrollViewer>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right"
+                    Grid.Row="1" Spacing="5" Margin="0,5,0,0">
+          <ComboBox Name="cmbSituations" MinWidth="140" />
+          <Button Name="btnUpdateSituation" Content="Güncelle" />
+        </StackPanel>
+      </Grid>
+    </TabItem>
+
+    <!-- Tab 2: Satış Analizleri -->
+    <TabItem Header="Satış Analizleri">
+      <Grid RowDefinitions="*,Auto" Margin="5">
+        <ScrollViewer>
+          <StackPanel Name="spSales" />
+        </ScrollViewer>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right"
+                    Grid.Row="1" Spacing="5" Margin="0,5,0,0">
+          <Button Name="btnAIAssistantSales" Content="AI Asistana Danış" />
+          <Button Name="btnSalesByHobby" Content="İlgilere Göre" />
+          <Button Name="btnSalesByAge" Content="Yaş aralığına göre" />
+          <Button Name="btnSalesByGender" Content="Cinsiyete göre" />
+          <Button Name="btnSalesByMonth" Content="Aya göre" />
+        </StackPanel>
+      </Grid>
+    </TabItem>
+
+    <!-- Tab 3: Lead Yönetimi -->
+    <TabItem Header="Lead Yönetimi">
+      <Grid RowDefinitions="*,Auto" Margin="5">
+        <ScrollViewer>
+          <StackPanel Name="spLead" />
+        </ScrollViewer>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right"
+                    Grid.Row="1" Spacing="5" Margin="0,5,0,0">
+          <Button Name="btnAIAssistantLead" Content="AI Asistana Danış" />
+          <Button Name="btnGanderLead" Content="Cinsiyete Göre" />
+          <Button Name="btnAgeLead" Content="Yaşa Göre" />
+          <Button Name="btnSourceLead" Content="Kaynağa Göre" />
+          <Button Name="btnStatusLead" Content="Duruma Göre" />
+        </StackPanel>
+      </Grid>
+    </TabItem>
+
+    <!-- Tab 4: RFM Analizi -->
+    <TabItem Header="RFM analizi">
+      <Grid RowDefinitions="*,Auto" Margin="5">
+        <ScrollViewer>
+          <StackPanel Name="spRFMChart" />
+        </ScrollViewer>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right"
+                    Grid.Row="1" Spacing="5" Margin="0,5,0,0">
+          <Button Name="btnRfm" Content="RFM verilerini güncelle" />
+          <Button Name="btnRFMChard" Content="RFM verilerini göster" />
+        </StackPanel>
+      </Grid>
+    </TabItem>
+
+    <!-- Tab 5: RFM Verileri -->
+    <TabItem Header="RFM verileri">
+      <Grid RowDefinitions="*,Auto,Auto" Margin="5">
+        <ScrollViewer>
+          <StackPanel Name="spRFMData" />
+        </ScrollViewer>
+        <StackPanel Orientation="Horizontal" Spacing="5"
+                    Grid.Row="1" Margin="0,5,5,5">
+          <ComboBox Name="cmbLoyalGroups" MinWidth="160" />
+          <Button Name="btnLoadData1" Content="RFM verilerini getir" />
+        </StackPanel>
+        <Grid Grid.Row="2" ColumnDefinitions="*,*,*" Margin="0,5,0,0">
+          <TextBlock Name="lblRecencyAvg" Text="Recency: --" />
+          <TextBlock Name="lblFrequencyAvg" Text="Frequency: --" Grid.Column="1" />
+          <TextBlock Name="lblMonetaryAvg" Text="Monetary: --" Grid.Column="2" />
+        </Grid>
+      </Grid>
+    </TabItem>
+
+  </TabControl>
+</Window>
