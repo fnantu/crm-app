@@ -1,4 +1,19 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet" />
+  <img src="https://img.shields.io/badge/C%23-12-239120?style=for-the-badge&logo=csharp" />
+  <img src="https://img.shields.io/badge/Avalonia_UI-Cross_Platform-5C2D91?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Docker-Supported-2496ED?style=for-the-badge&logo=docker" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" />
+</p>
+
 # CRM Uygulaması
+
+> **Not:** Bu proje başlangıçta bir **ders projesi** olarak Windows Forms ile geliştirilmiştir.  
+> Daha sonra çalışıp çalışmadığını test etmek için Linux'ta native olarak çalışan  
+> **Avalonia UI** sürümü eklenmiş ve servis katmanı İngilizce standartlara uygun hale getirilmiştir.
+
+Cross-platform **Customer Relationship Management** (Müşteri İlişkileri Yönetimi) uygulaması.  
+.NET 8 ile geliştirilmiştir, Windows (WinForms) ve Linux (Avalonia UI) üzerinde çalışır.
 
 > **Not:** Bu proje başlangıçta bir **ders projesi** olarak Windows Forms ile geliştirilmiştir.  
 > Daha sonra çalışıp çalışmadığını test etmek için Linux'ta native olarak çalışan  
