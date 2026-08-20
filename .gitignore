@@ -10,3 +10,5 @@ desktop.ini
 Thumbs.db
 /tmp/
 appsettings.json
+node_modules/
+package-lock.json
